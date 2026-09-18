@@ -1,6 +1,6 @@
 ## Sup! I'm Irfan Mehmud
 
-*Full-Stack Mobile Engineer building AI-powered applications.*
+*Full-Stack | AI | DevOps*
 
 ## 📌 Featured Work
 
