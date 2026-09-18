@@ -1,6 +1,6 @@
 ## Sup! I'm Irfan Mehmud
 
-*Full-Stack | AI | DevOps*
+*Full-Stack Deveopment | AI | DevOps*
 
 ## 📌 Featured Work
 
