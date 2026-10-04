@@ -1,10 +1,8 @@
-
-
-[![header](https://i.pinimg.com/1200x/45/26/d2/4526d2a65980018b807df679d65edfd4.jpg)
+![header](https://i.pinimg.com/1200x/45/26/d2/4526d2a65980018b807df679d65edfd4.jpg)
 
 <samp>
 
-:3
+:)
 
 Full-Stack  // AI // DevOps
 
