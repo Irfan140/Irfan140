@@ -1,15 +1,13 @@
-## Sup! I'm Irfan Mehmud
 
-*Full-Stack Deveopment | AI | DevOps*
 
-## 📌 Featured Work
+[![header](https://i.pinimg.com/1200x/45/26/d2/4526d2a65980018b807df679d65edfd4.jpg)
 
-- **[Stubady](https://github.com/Irfan140/Stubady):** An AI study companion that lets users learn from their own PDFs, notes, and web content through an AI assistant grounded in their materials.
+<samp>
 
-- **[NutriSnap](https://github.com/Irfan140/NutriSnap):** A mobile AI meal analyzer that uses food images to estimate calories, macronutrients, fiber, and other nutritional information.
+:3
 
-- **[Shikumi](https://github.com/Irfan140/Shikumi):** An extensible AI agent harness that gives AI models access to tools, context, and an execution environment for performing real-world tasks.
+Full-Stack  // AI // DevOps
 
-- **[NoteFlow](https://github.com/Irfan140/NoteFlow):** A full-stack note-taking application for capturing, organizing, and refining ideas through a mobile interface.
+<a href="https://www.irfan.bond/"><strong>website</strong></a> | <a href="https://medium.com/@neuron_sama"><strong>blogs</strong></a> | <a href="https://x.com/learnatick"><strong>x (twitter)</strong></a> | <a href="https://www.linkedin.com/in/irfan-mehmud/"><strong>LinkedIN</strong></a> 
 
----
+</samp>
